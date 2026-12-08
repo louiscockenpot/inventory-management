@@ -1,0 +1,87 @@
+/* Design tokens for a SaaS-style Vue 3 layout.
+   Copy to src/styles/tokens.css and import it once in main.js.
+   Set --color-accent (and its hover/soft variants) to the app's existing primary color. */
+:root {
+  /* Neutrals (slate) */
+  --color-bg: #f8fafc;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f1f5f9;
+  --color-border: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+  --color-text: #0f172a;
+  --color-text-muted: #64748b;
+  --color-text-subtle: #94a3b8;
+
+  /* Accent */
+  --color-accent: #2563eb;
+  --color-accent-hover: #1d4ed8;
+  --color-accent-soft: #eff6ff;
+
+  /* Status: text color on a soft background */
+  --color-success: #047857;  --color-success-soft: #ecfdf5;
+  --color-warning: #b45309;  --color-warning-soft: #fffbeb;
+  --color-danger: #b91c1c;   --color-danger-soft: #fef2f2;
+  --color-info: #1d4ed8;     --color-info-soft: #eff6ff;
+
+  /* Sidebar (light by default; for a dark sidebar use #0f172a / #cbd5e1 / #1e293b) */
+  --sidebar-bg: #ffffff;
+  --sidebar-text: #475569;
+  --sidebar-item-hover: #f1f5f9;
+  --sidebar-item-active-bg: var(--color-accent-soft);
+  --sidebar-item-active-text: var(--color-accent);
+
+  /* Spacing: 4px scale, use nothing else */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Radius and elevation */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 999px;
+  --shadow-sm: 0 1px 2px rgb(15 23 42 / 0.06);
+  --shadow-md: 0 4px 12px rgb(15 23 42 / 0.08);
+  --shadow-lg: 0 12px 32px rgb(15 23 42 / 0.14);
+
+  /* Typography (system stack: no web-font download) */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "SFMono-Regular", Consolas, monospace;
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 14px;
+  --text-md: 16px;
+  --text-lg: 18px;
+  --text-xl: 22px;
+  --text-2xl: 28px;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  /* Layout */
+  --sidebar-w: 248px;
+  --sidebar-w-collapsed: 72px;
+  --topbar-h: 64px;
+  --content-max: 1440px;
+
+  /* Stacking order: sidebar < topbar < drawer < dropdown < modal */
+  --z-sidebar: 20;
+  --z-topbar: 30;
+  --z-drawer: 40;
+  --z-dropdown: 50;
+  --z-modal: 60;
+
+  /* Interaction */
+  --focus-ring: 0 0 0 3px rgb(37 99 235 / 0.35);
+  --transition: 150ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --transition: 0ms; }
+}
