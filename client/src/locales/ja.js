@@ -320,6 +320,39 @@ export default {
     selectLanguage: '言語を選択'
   },
 
+  // Reports page
+  reports: {
+    title: 'パフォーマンスレポート',
+    description: '四半期ごとの実績指標と月次トレンドを確認できます',
+    monthLabel: '{year}年{month}',
+    notAvailable: 'N/A',
+    quarterly: {
+      title: '四半期実績',
+      quarter: '四半期',
+      totalOrders: '総注文数',
+      totalRevenue: '総売上',
+      avgOrderValue: '平均注文額',
+      fulfillmentRate: '出荷完了率'
+    },
+    monthlyTrend: {
+      title: '月次売上推移'
+    },
+    monthOverMonth: {
+      title: '前月比分析',
+      month: '月',
+      orders: '注文数',
+      revenue: '売上',
+      change: '増減',
+      growthRate: '成長率'
+    },
+    summary: {
+      totalRevenue: '総売上（年初来）',
+      avgMonthlyRevenue: '月平均売上',
+      totalOrders: '総注文数（年初来）',
+      bestQuarter: '最高実績の四半期'
+    }
+  },
+
   // Common
   common: {
     loading: '読み込み中...',
